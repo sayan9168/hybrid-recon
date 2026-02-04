@@ -1,0 +1,5 @@
+scapy
+requests
+matplotlib
+networkx
+numpy  # optional for advanced scoring
